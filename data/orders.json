@@ -1,0 +1,20 @@
+[
+  {
+    "order_id": "1001",
+    "status": "paid",
+    "amount": 25,
+    "parking_lot": "A区停车场"
+  },
+  {
+    "order_id": "1002",
+    "status": "failed",
+    "amount": 18,
+    "parking_lot": "B区停车场"
+  },
+  {
+    "order_id": "1003",
+    "status": "pending",
+    "amount": 32,
+    "parking_lot": "C区停车场"
+  }
+]
